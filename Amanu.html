@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DMU Software Engineering</title>
+  <style>
+    :root {
+      --bg-color: #f0f8ff;
+      --text-color: #333;
+      --card-bg: white;
+      --header-bg: #004080;
+      --footer-bg: #004080;
+      --highlight: #003366;
+    }
+
+    body.dark {
+      --bg-color: #121212;
+      --text-color: #f0f0f0;
+      --card-bg: #1e1e1e;
+      --header-bg: #222;
+      --footer-bg: #222;
+      --highlight: #007acc;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 0;
+      transition: all 0.3s ease;
+    }
+
+    header {
+      background-color: var(--header-bg);
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .dark-toggle {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+    }
+
+    nav {
+      background-color: var(--highlight);
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0.8rem 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: var(--highlight);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      margin-top: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    form label {
+      margin-top: 10px;
+    }
+
+    form input, form select, form textarea, form button {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background-color: var(--highlight);
+      color: white;
+      margin-top: 15px;
+      cursor: pointer;
+      border: none;
+    }
+
+    form button:hover {
+      background-color: #0066cc;
+    }
+
+    #output, #contactOutput {
+      margin-top: 15px;
+      color: green;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--highlight);
+      color: white;
+    }
+
+    footer {
+      background-color: var(--footer-bg);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DMU Software Engineering Students</h1>
+    <button class="dark-toggle" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#technology">Technology</a>
+    <a href="#ethics">Code of Ethics</a>
+    <a href="#group">Group Members</a>
+    <a href="#login">Login</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Home</h2>
+      <p>
+        We are second-year Software Engineering students at DMU. This website is created as part of our course assignment to showcase our knowledge in web development, teamwork, and software engineering principles.<br><br>
+        <strong>Website Purpose:</strong> Our goal is to inform, share, and demonstrate what we learn as aspiring software engineers.
+      </p>
+    </section>
+
+    <section id="about">
+      <h2>About Us (Software Engineering)</h2>
+      <p>Software Engineering is the application of engineering principles to software development. It ensures software is built efficiently and meets user needs.</p>
+      <p><strong>Purpose:</strong> To develop reliable, maintainable, and high-quality software.</p>
+      <p><strong>Types of Software Engineering:</strong></p>
+      <ul>
+        <li>Frontend Development</li>
+        <li>Backend Development</li>
+        <li>Full Stack Engineering</li>
+        <li>DevOps</li>
+        <li>Security Engineering</li>
+        <li>AI/Data Engineering</li>
+      </ul>
+      <p><strong>Ways of Learning:</strong></p>
+      <ul>
+        <li>University courses</li>
+        <li>Online platforms (Coursera, Udemy)</li>
+        <li>Personal projects</li>
+        <li>Hackathons and internships</li>
+      </ul>
+      <p><strong>Job Opportunities:</strong></p>
+      <ul>
+        <li>Software Developer</li>
+        <li>System Analyst</li>
+        <li>Database Administrator</li>
+        <li>QA Tester</li>
+        <li>Cybersecurity Engineer</li>
+        <li>AI/ML Engineer</li>
+      </ul>
+      <a href="https://en.wikipedia.org/wiki/Software_engineering" target="_blank">Learn more on Wikipedia</a>
+    </section>
+
+    <section id="technology">
+      <h2>Technology in Software Engineering</h2>
+      <p>Technology powers everything we do in software engineering—from programming languages and databases to cloud systems. Emerging fields like AI, IoT, and blockchain are shaping the future of development.</p>
+      <a href="https://www.ibm.com/topics/software-engineering" target="_blank">Learn more at IBM</a>
+    </section>
+
+    <section id="ethics">
+      <h2>Software Engineering Code of Ethics</h2>
+      <ul>
+        <li>Act in the public interest</li>
+        <li>Maintain honesty and integrity</li>
+        <li>Respect privacy and confidentiality</li>
+        <li>Deliver quality software</li>
+        <li>Continue learning and improving</li>
+      </ul>
+      <a href="https://ethics.acm.org/code-of-ethics/software-engineering-code/" target="_blank">Full Code of Ethics</a>
+    </section>
+
+    <section id="group">
+      <h2>Assignment Group Members</h2>
+      <table>
+        <thead>
+          <tr><th>No.</th><th>Full Name</th><th>Student ID</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>ABAYNEH DESALEGN MOSSIE</td><td>DMUUGR0007/16</td></tr>
+          <tr><td>2</td><td>AEMIRO BELETE ALIMAW</td><td>DMUUGR0133/16</td></tr>
+          <tr><td>3</td><td>AMANUEL WUBET TEMESGEN</td><td>DMUUGR4156</td></tr>
+          <tr><td>4</td><td>ASKALEMARIAM AMAN DESSIE</td><td>DMUUGR0236/16</td></tr>
+          <tr><td>5</td><td>BETELEHEM MESFIN YITATIH</td><td>DMUUGR4133/16</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="login">
+      <h2>Login / Sign Up</h2>
+      <form id="userForm">
+        <label>Name:</label>
+        <input type="text" id="name" required />
+        <label>Email:</label>
+        <input type="email" id="email" required />
+        <label>Password:</label>
+        <input type="password" id="password" required />
+        <label>Gender:</label>
+        <select id="gender" required>
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="output"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label>Your Name:</label>
+        <input type="text" id="contactName" required />
+        <label>Your Email:</label>
+        <input type="email" id="contactEmail" required />
+        <label>Your Message:</label>
+        <textarea id="contactMessage" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div id="contactOutput"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 DMU Software Engineering</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark");
+    }
+
+    document.getElementById("userForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const gender = document.getElementById("gender").value;
+
+      if (name && gender) {
+        document.getElementById("output").innerText = `Welcome, ${name}! You have signed up as a ${gender}.`;
+        this.reset();
+      } else {
+        document.getElementById("output").innerText = "Please fill in all fields correctly.";
+      }
+    });
+
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("contactName").value.trim();
+
+      if (name) {
+        document.getElementById("contactOutput").innerText = `Thank you, ${name}! We received your message.`;
+        this.reset();
+      } else {
+        document.getElementById("contactOutput").innerText = "Please complete all contact fields.";
+      }
+    });
+  </script>
+</body>
+</html>
